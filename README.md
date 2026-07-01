@@ -136,7 +136,3 @@ docker compose down
 ├── LICENSE
 └── README.md
 ```
-
-## Interview Talking Point
-
-> I built SysMonitor, a containerized observability stack using Docker Compose to orchestrate Prometheus, Grafana, and Node Exporter. Node Exporter exposes host-level metrics (CPU, memory, disk, network), Prometheus scrapes and stores them as time-series data on a 15-second interval, and Grafana queries Prometheus to render live dashboards. I also configured PromQL-based alerting rules—for example, firing when CPU usage exceeds 80%—which demonstrates the full metrics pipeline from collection to visualization to threshold-based alerting. This project reflects practical DevOps skills in infrastructure-as-code, container networking, and the Prometheus ecosystem that underpin modern SRE and platform engineering practices.
